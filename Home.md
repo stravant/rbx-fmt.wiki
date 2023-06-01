@@ -1,1 +1,1 @@
-only fat jews like stravant come here because stravant is fat and this entire shit is fat you cunt
+Aye be cool guys :/
